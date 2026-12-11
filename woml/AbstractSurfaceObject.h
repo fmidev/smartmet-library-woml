@@ -20,7 +20,6 @@ class AbstractSurfaceObject : public Feature
 {
  public:
   AbstractSurfaceObject();
-  ~AbstractSurfaceObject() override = default;
   void envelope(const std::optional<Envelope>& theEnvelope);
 
   void elevation(const std::optional<Elevation>& theElevation);

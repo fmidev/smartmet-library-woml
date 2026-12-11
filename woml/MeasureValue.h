@@ -14,6 +14,11 @@ class MeasureValue
 {
  public:
   virtual ~MeasureValue() = default;
+  MeasureValue() = default;
+  MeasureValue(const MeasureValue&) = default;
+  MeasureValue& operator=(const MeasureValue&) = default;
+  MeasureValue(MeasureValue&&) = default;
+  MeasureValue& operator=(MeasureValue&&) = default;
   virtual const std::string& value() const = 0;
   virtual const std::string& unit() const = 0;
 

@@ -39,7 +39,6 @@ class ParameterTimeSeriesPoint : public Feature
 {
  public:
   ParameterTimeSeriesPoint(const std::string& theClassNameExt);
-  ~ParameterTimeSeriesPoint() override = default;
 
   void timePeriod(const Fmi::TimePeriod& theTimePeriod);
   const Fmi::TimePeriod& timePeriod() const;
